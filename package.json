@@ -18,7 +18,7 @@
 		"README.md"
 	],
 	"keywords": ["slim", "typescript", "javascript", "converter", "migration"],
-	"license": "ISC",
+	"license": "MIT",
 	"dependencies": {
 		"@babel/parser": "7.29.7"
 	},

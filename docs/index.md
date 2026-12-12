@@ -32,9 +32,11 @@ export func greet(user: User, role: number) -> string {
 
 The converter works on whole folders: each `.js`, `.mjs`, `.cjs`, `.jsx`, `.ts`, `.mts`, `.cts` and `.tsx` file gets a `.slim` file, types are followed between files, and the result is compiled with Slim when `@slim-lang/core` is installed. What Slim refuses and can be fixed without changing what the code does is fixed; everything else is reported with the file and, where there is one, the line.
 
+What Slim Convert is and what it is for: see the [README](../README.md).
+
 ## Getting started
 
-- [What is Slim Convert?](01-start.md): what the converter does, what it keeps, and the usual workflow
+- [Getting started](01-start.md): a first example, the main API and where to go next
 - [Installation](02-installation.md): requirements and installing the CLI
 
 ## Using it
