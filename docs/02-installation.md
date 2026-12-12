@@ -61,3 +61,5 @@ npx slim-convert src
 Each source file in `src` now has a `.slim` file next to it. Set up the Slim project itself (`slimconfig.json`, the entry file) as described in the [Slim installation guide](https://github.com/cdmtn/slim-lang), then build it with `slmc build`.
 
 Next: every [command-line option](03-cli.md), or the [JavaScript API](04-api.md).
+
+Next: [Command line](03-cli.md).

@@ -125,3 +125,5 @@ What each kind of report means, which ones have no line, and the exit codes are 
 | `0` | Every file was converted, and nothing was reported as an error. Warnings and notes don't change the code |
 | `1` | A file could not be converted or doesn't compile: a parse error, an error from the converter, a Slim compile error, an `exists` or a `same-output` error |
 | `2` | A usage error: no input, an unknown option, a path that doesn't exist, `--stdout` with a folder or with several files, no source files found, inputs with no folder in common |
+
+Next: [JavaScript API](04-api.md).

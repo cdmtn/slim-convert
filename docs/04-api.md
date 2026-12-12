@@ -101,3 +101,5 @@ Every item of `diagnostics` has these fields:
 | `file` | Only on reports about the `.slim` file: the path of that file. The other reports are about the source file of the result |
 
 `line` and `column` point into the `.slim` file when `file` is set (Slim compile errors and repair notes), and into the source file otherwise. Reports with no line: `same-output`, `exists`, `internal` and some notes, like `open-tuple`. Repair notes have a line but no column.
+
+Next: [JavaScript](05-javascript.md).

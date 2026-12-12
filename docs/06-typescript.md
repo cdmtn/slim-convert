@@ -387,3 +387,5 @@ with the note:
 ```text
 note: the type "Options" comes from "pkg" and became "any"
 ```
+
+Next: [CommonJS](07-commonjs.md).

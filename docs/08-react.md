@@ -273,3 +273,5 @@ These stay as they are, and the message says what to write instead:
 - A fragment with several children becomes a `<div style="display: contents">`.
 - A lazy component shows nothing until its module loads: the fallback of `Suspense` isn't shown.
 - A function inside a component sees the current value of a state, not the value of the render it was made in.
+
+Next: [Reports and exit codes](09-reports.md).

@@ -138,3 +138,5 @@ export default module.exports
 ```
 
 A file that declares its own `module`, `exports` or `require` variable is not treated as CommonJS.
+
+Next: [React](08-react.md).

@@ -118,3 +118,5 @@ A name that is only declared (`declare const VERSION: string`) is accepted while
 | `0` | Nothing was reported as an error. Warnings and notes don't change the exit code |
 | `1` | At least one error: a file that can't be parsed or converted, a Slim compile error, an existing `.slim` file that was kept, two files with the same output |
 | `2` | A usage error, and nothing was converted: no input, an unknown option, a path that doesn't exist, `--stdout` with a folder or several files, no JavaScript or TypeScript files found, inputs with no folder in common |
+
+Next: [Limitations](10-limitations.md).

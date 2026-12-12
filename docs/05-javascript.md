@@ -83,3 +83,5 @@ export const double = function (n) {
 - A statement that starts with `or(` or `and[` (a call of a function named `or`, for example) gets a `;` in front, because Slim would read it as the `or` or `and` operator continuing the line above.
 - A file with only CRLF line endings gives a `.slim` file with CRLF line endings, including the lines the converter adds. In any other file the endings are left as they are, and added lines end with LF.
 - Comments, blank lines and indentation stay as they were.
+
+Next: [TypeScript](06-typescript.md).
